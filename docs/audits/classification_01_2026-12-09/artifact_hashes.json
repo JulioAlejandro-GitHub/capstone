@@ -1,0 +1,18 @@
+{
+  "publication_resolution.json": "200822dd50c7f4a5b325ecd2b10c014824cfe5cbec50fe389b4d102f08b6996a",
+  "evidence.json": "e1751121b0c8cf30e2bcd0a3109d4094d62e789b667563e4feb1ee4cb7447198",
+  "collect.py": "830948c4f43d77d2d8207d0fcfc312c940a0317f3b68075e203325b992069cce",
+  "case_timeline.json": "30c92bcea5d9de8ddd3db3c77220854ea54df63b7255d2032c41c7582fa5bf0e",
+  "readonly_queries.sql": "e343c33f5540856eda7faf17c735f7858f64a4e103702e4c3b05787c8514d951",
+  "reproduction.json": "cdb73b8e99db09a1a9365e56021abf9c2a6255f3ed911d928f5fddd5f558248b",
+  "input_contract_comparison.json": "cd722442fdf2d96e50317b0f0af106f517f5c509573db13ce3aede07b169b02e",
+  "reproduce.py": "8bd658d7e1b0e6e69eb94b1451670bf38eb522c3ce850e2db9b447333c008dcc",
+  "REPORT.md": "b7c410854f905b6f384c7e37b2d0a58579b508d12233e649b1f9057959fb659d",
+  "root_cause.json": "191a1476fb5edeff5ff37844f9dab6130afb6c0cbbdd0ec0bc95be47b8073fae",
+  "case_resources.json": "a82f6dab20d2398b3257483db8260f0c857163509a0209c16ffdaa76375c19da",
+  "discovery.json": "df48094a5ef7d8f8fb672c92cc380291745c0f3d84576475ed6cf27db57eb411",
+  "related_evidence.json": "5b89ddf33ce0dda66bc3c7b8ef1fc9fbe1864943cb7c5f5dde66842a4b7638d4",
+  "reproduction.log": "386d4be0688cd0f55d6b9b1c8d4d6694ec354c4a009b8f3367ccb153f9214fe2",
+  "custom_cnn_training_contract.json": "3d19de953451a4f85820fe7f735864800a886a5de0b0037a7b811eb0e6e25bcf",
+  "crop_validation.json": "155eaf34f4bcba2b58427841886ac0fc429ba197c89d1be0770f2c993f64a7e1"
+}

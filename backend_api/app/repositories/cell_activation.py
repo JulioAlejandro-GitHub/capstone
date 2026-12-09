@@ -26,13 +26,31 @@ def assessment_contract(connection: Connection, attempt: UUID) -> dict:
     """), {'id': attempt}).mappings().one())
 
 
+def preprocessing_snapshot(contract: dict) -> dict:
+    if contract.get('framework') == 'pytorch_openclip' or 'input' in contract:
+        return contract['external']
+    if 'shape' not in contract:
+        return contract['external']
+    from src.malaria_dl.data.input_contract import validate_input_contract
+    validated = validate_input_contract(contract)
+    return {**validated['external'], 'input_contract': validated}
+
+
+def input_signature(contract: dict) -> dict:
+    if 'input' in contract:
+        return contract['input']
+    from src.malaria_dl.data.input_contract import validate_input_contract
+    validated = validate_input_contract(contract)
+    return {'shape': validated['shape'], 'dtype': validated['dtype']}
+
+
 def register_evidence(connection: Connection, training: dict, binding: dict, contract: dict, path: str) -> dict:
     params = {'artifact': binding['checkpoint_artifact_id'], 'version': binding['model_version_id'],
               'train': str(training['training_run_id']), 'path': path, 'size': binding['bytes'],
               'sha': binding['sha256'], 'model': training.get('model_name') or contract['architecture'],
-              'preprocessing': json.dumps(contract['external']), 'mapping': json.dumps(contract['label_mapping']),
+              'preprocessing': json.dumps(preprocessing_snapshot(contract)), 'mapping': json.dumps(contract['label_mapping']),
               # A zero-shot contract keeps its registered input signature instead of a Keras shape.
-              'input': json.dumps(contract['input'] if 'input' in contract else {'shape': contract['shape']}),
+              'input': json.dumps(input_signature(contract)),
               'output': json.dumps(contract['output']), 'framework': contract.get('framework', 'keras'),
               'metadata': json.dumps({'architecture': contract['architecture'],
                 'assessment_checkpoint_identity_id': binding['checkpoint_artifact_id']})}
@@ -92,7 +110,7 @@ def create_deployment(connection: Connection, binding: dict, attempt: str | None
             'threshold': Decimal(repr(decision['effective'])), 'threshold_snapshot': json.dumps({
                 'value': decision['effective'], 'source': 'assessment_decision' if attempt else 'configured_decision',
                 'assessment_attempt_id': attempt, 'decision': decision}),
-            'preprocessing': json.dumps(contract['external']), 'mapping': json.dumps(contract['label_mapping']),
+            'preprocessing': json.dumps(preprocessing_snapshot(contract)), 'mapping': json.dumps(contract['label_mapping']),
             'metadata': json.dumps({'production_scope': 'stage2_experimental', 'stage2': {'eligible': True},
                                     'technical_contract': {'architecture': contract['architecture']}, 'actor': actor})}).scalar_one())
 

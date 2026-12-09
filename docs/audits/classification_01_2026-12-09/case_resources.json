@@ -1,0 +1,42 @@
+{
+  "image_ingestion_batches": [
+    {
+      "id": "a2988522-442f-48f0-8524-18ac480ffe6b",
+      "subject_id": "140129e9-61b6-4396-995c-99a7b7b65a82",
+      "case_id": "6d5ec493-08b0-442f-b5ee-4569e44e85b5",
+      "sample_id": "a840d2a4-d3e0-4565-89ce-cb6747363d5f",
+      "slide_id": "13c94976-b70b-4748-b6f3-2febede04580",
+      "acquisition_origin": "manual_upload",
+      "source_system": null,
+      "source_group_key": null,
+      "expected_image_count": null,
+      "received_image_count": 1,
+      "status": "complete",
+      "created_by": "9fdddd0f-e485-4c18-b75d-df3869917f41",
+      "created_at": "2026-12-09 12:21:25.492905+00:00",
+      "updated_at": "2026-12-09 12:21:25.492905+00:00",
+      "completed_at": "2026-12-09 12:21:25.492905+00:00",
+      "metadata_json": {
+        "client_request_id": "fa5ba33a-9d68-4776-a6e4-54351756ce51"
+      }
+    }
+  ],
+  "quality_assessment_queue_items": [
+    {
+      "id": "0e0d85d8-e517-46e9-b6de-ce13d1bf4799",
+      "analysis_run_id": "89a1905d-29dc-4103-9191-932d72facb06",
+      "priority": 50,
+      "status": "completed",
+      "requested_by": "9fdddd0f-e485-4c18-b75d-df3869917f41",
+      "requested_at": "2026-12-09 12:21:25.591402+00:00",
+      "started_at": "2026-12-09 12:21:25.603268+00:00",
+      "completed_at": "2026-12-09 12:21:34.592292+00:00",
+      "failed_at": null,
+      "attempt_count": 1,
+      "last_error_code": null,
+      "last_error_message": null,
+      "created_at": "2026-12-09 12:21:25.591402+00:00",
+      "updated_at": "2026-12-09 12:21:34.592292+00:00"
+    }
+  ]
+}

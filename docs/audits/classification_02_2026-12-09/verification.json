@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "deployment_id": "4dcd7189-f359-4e45-81ab-5155142c372c",
+  "model_version_id": "695ce57d-6504-425e-ac41-050b2ec57f1d",
+  "train": "33348978-9acf-4fb6-a1da-fefe0aa6f3be",
+  "contract": {
+    "dtype": "float32",
+    "shape": [
+      null,
+      200,
+      200,
+      3
+    ],
+    "decode": "tf_decode_image_rgb_v1",
+    "output": {
+      "dtype": "float32",
+      "shape": [
+        null,
+        1
+      ],
+      "meaning": "probability_parasitized",
+      "activation": "sigmoid"
+    },
+    "resize": {
+      "method": "bilinear",
+      "location": "loader",
+      "antialias": false
+    },
+    "channels": 3,
+    "external": {
+      "mode": "rescale_0_1",
+      "version": "tf_preprocessing_v1",
+      "location": "loader",
+      "output_order": "RGB"
+    },
+    "internal": {
+      "mode": null,
+      "location": "none"
+    },
+    "architecture": "custom_cnn",
+    "source_order": "RGB",
+    "source_scale": "0_255",
+    "label_mapping": {
+      "0": "uninfected",
+      "1": "parasitized",
+      "positive_class": 1,
+      "positive_label": "parasitized"
+    },
+    "schema_version": "malaria_input_v1",
+    "adapter_version": "1.0"
+  },
+  "provenance": {
+    "source": "verified_assessment",
+    "attempt_id": "e532af3b-6f67-445f-a641-a0529754edb8",
+    "reason": "immutable_publication_missing_dtype"
+  },
+  "crop_id": "56891518-0145-4150-9aaf-26c00eb8693d",
+  "input_shape": [
+    1,
+    200,
+    200,
+    3
+  ],
+  "output": [
+    [
+      0.053373679518699646
+    ]
+  ],
+  "historical_run_status": "failed",
+  "historical_error_code": "MODEL_INPUT_SIGNATURE_SNAPSHOT_CONFLICT",
+  "historical_signature": {
+    "shape": [
+      null,
+      200,
+      200,
+      3
+    ]
+  },
+  "persisted_predictions": false
+}

@@ -1,0 +1,56 @@
+2026-12-09 12:37:50.732104: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-09 12:37:50.760981: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-09 12:37:50.800529: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-09 12:37:50.844164: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-09 12:37:50.859431: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-09 12:37:50.946394: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-09 12:37:51.751805: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+mkdir -p failed for path /nonexistent/.config/matplotlib: [Errno 13] Permission denied: '/nonexistent'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-tjar0x_f because there was an issue with the default path (/nonexistent/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1958, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UniqueViolation: duplicate key value violates unique constraint "uq_model_versions_checkpoint_artifact"
+DETAIL:  Key (checkpoint_artifact_id)=(6d489084-a2b2-55ca-8ed0-1385697fbea5) already exists.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<stdin>", line 33, in <module>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1463, in execute
+    return meth(
+           ^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 533, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1683, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1837, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2347, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1958, in _exec_single_context
+    self.dialect.do_execute(
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+  File "/usr/local/lib/python3.12/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.IntegrityError: (psycopg.errors.UniqueViolation) duplicate key value violates unique constraint "uq_model_versions_checkpoint_artifact"
+DETAIL:  Key (checkpoint_artifact_id)=(6d489084-a2b2-55ca-8ed0-1385697fbea5) already exists.
+[SQL: INSERT INTO model_versions(id,model_id,training_run_id,checkpoint_artifact_id,model_name,
+ artifact_sha256,artifact_size_bytes,artifact_hash_reuse_justification,framework,framework_version,
+ preprocessing_profile_snapshot,class_mapping,input_signature,output_signature,status,lineage_status,metadata)
+ SELECT %(new)s,model_id,training_run_id,checkpoint_artifact_id,model_name,artifact_sha256,artifact_size_bytes,
+ %(reason)s,framework,framework_version,CAST(%(pre)s AS jsonb),class_mapping,CAST(%(sig)s AS jsonb),output_signature,
+ 'candidate','resolved',metadata || CAST(%(meta)s AS jsonb) FROM model_versions WHERE id=%(old)s]
+[parameters: {'new': '3f041f5d-c758-4792-b8a3-caad6788db14', 'reason': 'CLASSIFICATION-01: metadata-only successor; identical TRAIN-owned checkpoint', 'pre': '{"location": "loader", "mode": "rescale_0_1", "output_order": "RGB", "version": "tf_preprocessing_v1", "input_contract": {"adapter_version": "1.0", " ... (534 characters truncated) ... "loader", "method": "bilinear"}, "schema_version": "malaria_input_v1", "shape": [null, 200, 200, 3], "source_order": "RGB", "source_scale": "0_255"}}', 'sig': '{"shape": [null, 200, 200, 3], "dtype": "float32"}', 'meta': '{"supersedes_model_version_id": "695ce57d-6504-425e-ac41-050b2ec57f1d", "contract_repair": "CLASSIFICATION-01"}', 'old': '695ce57d-6504-425e-ac41-050b2ec57f1d'}]
+(Background on this error at: https://sqlalche.me/e/21/gkpj)

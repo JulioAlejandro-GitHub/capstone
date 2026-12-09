@@ -1,0 +1,112 @@
+[
+  {
+    "field": "shape",
+    "training": [
+      null,
+      200,
+      200,
+      3
+    ],
+    "published": [
+      null,
+      200,
+      200,
+      3
+    ],
+    "resolved": null,
+    "status": "see canonical experiment; full contract not persisted in publication"
+  },
+  {
+    "field": "dtype",
+    "training": "float32",
+    "published": null,
+    "resolved": null,
+    "status": "missing_dtype_causes_failure"
+  },
+  {
+    "field": "channels",
+    "training": 3,
+    "published": null,
+    "resolved": null,
+    "status": "see canonical experiment; full contract not persisted in publication"
+  },
+  {
+    "field": "source_order",
+    "training": "RGB",
+    "published": null,
+    "resolved": null,
+    "status": "see canonical experiment; full contract not persisted in publication"
+  },
+  {
+    "field": "source_scale",
+    "training": "0_255",
+    "published": null,
+    "resolved": null,
+    "status": "see canonical experiment; full contract not persisted in publication"
+  },
+  {
+    "field": "resize",
+    "training": {
+      "antialias": false,
+      "location": "loader",
+      "method": "bilinear"
+    },
+    "published": null,
+    "resolved": null,
+    "status": "see canonical experiment; full contract not persisted in publication"
+  },
+  {
+    "field": "external",
+    "training": {
+      "location": "loader",
+      "mode": "rescale_0_1",
+      "output_order": "RGB",
+      "version": "tf_preprocessing_v1"
+    },
+    "published": {
+      "mode": "rescale_0_1",
+      "version": "tf_preprocessing_v1",
+      "location": "loader",
+      "output_order": "RGB"
+    },
+    "resolved": null,
+    "status": "see canonical experiment; full contract not persisted in publication"
+  },
+  {
+    "field": "internal",
+    "training": {
+      "location": "none",
+      "mode": null
+    },
+    "published": null,
+    "resolved": null,
+    "status": "see canonical experiment; full contract not persisted in publication"
+  },
+  {
+    "field": "label_mapping",
+    "training": {
+      "0": "uninfected",
+      "1": "parasitized",
+      "positive_class": 1,
+      "positive_label": "parasitized"
+    },
+    "published": null,
+    "resolved": null,
+    "status": "see canonical experiment; full contract not persisted in publication"
+  },
+  {
+    "field": "output",
+    "training": {
+      "activation": "sigmoid",
+      "dtype": "float32",
+      "meaning": "probability_parasitized",
+      "shape": [
+        null,
+        1
+      ]
+    },
+    "published": null,
+    "resolved": null,
+    "status": "see canonical experiment; full contract not persisted in publication"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "error_code": "MODEL_INPUT_SIGNATURE_SNAPSHOT_CONFLICT",
+  "original_exception": "InputContractError: INPUT_SIGNATURE_SNAPSHOT_CONFLICT",
+  "field": "model_versions.input_signature.dtype",
+  "actual": null,
+  "expected_from_train": "float32",
+  "writer": "backend_api/app/repositories/cell_activation.py:34",
+  "failure": "backend_api/app/services/cell_classification.py:1583",
+  "validator": "malaria_dl_local_project/src/malaria_dl/data/input_contract.py:162",
+  "model": "custom_cnn",
+  "training_run_id": "33348978-9acf-4fb6-a1da-fefe0aa6f3be",
+  "after_checkpoint_load": true,
+  "before_crop_preprocessing": true,
+  "biomedclip_residue": false,
+  "functional_changes": false,
+  "operational_retry": false
+}

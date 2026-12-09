@@ -58,12 +58,26 @@ class CellActivationService:
                     resolved.source_evaluation_attempt_id) else ['Sin evidencia de evaluación']}
 
     @staticmethod
-    def _smoke(model: Any, resolved: Any) -> None:
+    def _validate_model_contract_and_inference(model: Any, resolved: Any) -> None:
         import numpy as np
         expected = (resolved.input_height, resolved.input_width, resolved.input_channels)
         if tuple(model.input_shape[1:]) != expected:
             raise GovernanceStateError('Las dimensiones del checkpoint no coinciden con el contrato registrado.')
-        output = np.asarray(model.predict(np.zeros((1, *expected), dtype='float32'), verbose=0))
+        batch = np.zeros((1, *expected), dtype='float32')
+        if resolved.framework != 'pytorch_openclip':
+            from app.services.cell_classification import CellClassificationService, CellClassificationError
+            from src.malaria_dl.data.input_contract import transform_bytes, InputContractError
+            from PIL import Image
+            import io
+            try:
+                contract = CellClassificationService._resolved_input_contract(resolved)
+                CellClassificationService._validate_loaded_model_contract(model, resolved)
+                buffer = io.BytesIO()
+                Image.new('RGB', (expected[1], expected[0]), (64, 128, 192)).save(buffer, format='PNG')
+                batch = np.asarray(transform_bytes(buffer.getvalue(), contract))[None, ...]
+            except (CellClassificationError, InputContractError) as exc:
+                raise GovernanceStateError('El contrato publicado no es válido para clasificación celular.') from exc
+        output = np.asarray(model.predict(batch, verbose=0))
         width = int(_signature_shape(resolved.output_signature, output=True)[-1])
         if output.shape != (1, width) or not np.isfinite(output).all() or not ((output >= 0) & (output <= 1)).all():
             raise GovernanceStateError('El checkpoint no produce scores válidos para clasificación celular.')
@@ -102,7 +116,7 @@ class CellActivationService:
                     rows = self.resolver._fetch_candidates(connection=connection)
                     if len(rows) == 1 and rows[0].get('deployment_id'):
                         resolved = self.resolver._safe_validate(rows[0], require_active=True)
-                        self.resolver.load(resolved)
+                        self._validate_model_contract_and_inference(self.resolver.load(resolved), resolved)
                         return self._result(training_run_id, resolved.model_version_id, resolved.deployment_id, True)
                 if current and str(current[0]['model_version_id']) != str(version_id) and not replace_existing:
                     raise GovernanceStateError('STAGE2_SELECTION_EXISTS: ya hay otro modelo activo. Confirma el reemplazo.')
@@ -133,7 +147,7 @@ class CellActivationService:
                     if len(rows) != 1:
                         raise GovernanceStateError('No se pudo resolver la versión seleccionada.')
                     resolved = self.resolver._safe_validate(rows[0], require_active=False)
-                    self._smoke(self.resolver.load(resolved), resolved)
+                    self._validate_model_contract_and_inference(self.resolver.load(resolved), resolved)
                     repository.activate_deployment(connection, deployment, actor, reason)
                     repository.mark_active_training(connection, training_run_id, actor, reason)
                     return self._result(training_run_id, version_id, deployment, False)
@@ -177,7 +191,7 @@ class CellActivationService:
                 if len(rows) != 1:
                     raise GovernanceStateError('No se pudo resolver el checkpoint seleccionado.')
                 resolved = self.resolver._safe_validate(rows[0], require_active=False)
-                self._smoke(self.resolver.load(resolved), resolved)
+                self._validate_model_contract_and_inference(self.resolver.load(resolved), resolved)
                 repository.activate_deployment(connection, deployment, actor, reason)
                 repository.mark_active_training(connection, training_run_id, actor, reason)
                 return self._result(training_run_id, binding['model_version_id'], deployment, False)

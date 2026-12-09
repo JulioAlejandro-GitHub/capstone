@@ -337,6 +337,7 @@ class ProductiveModelResolver:
         statement = text(
             """
             SELECT
+              threshold_identity.identity->'model' assessment_model,
               d.id::text deployment_id,d.deployment_name,d.environment,d.alias,
               d.status production_status,d.model_version_id::text,
               d.checkpoint_artifact_id::text,d.artifact_sha256 deployment_sha256,
@@ -615,6 +616,30 @@ class ProductiveModelResolver:
                 raise ProductiveModelError(
                     "MODEL_DEPENDENCY_INVALID", reason=getattr(exc, "reason", None) or str(exc)) from exc
         preprocessing["mode"] = mode
+        if framework != "pytorch_openclip" and "dtype" not in input_signature:
+            # Historical publication payloads are immutable. Resolve only from
+            # the verified assessment bound to these exact TRAIN-owned bytes.
+            binding = _json_object(row.get("assessment_model"))
+            contract = binding.get("input_contract")
+            if contract is not None:
+                from src.malaria_dl.data.input_contract import validate_input_contract, InputContractError
+                try:
+                    contract = validate_input_contract(contract)
+                    if (str(binding.get("training_run_id")) != str(row["source_training_run_id"])
+                            or binding.get("sha256") != row.get("deployment_sha256")
+                            or binding.get("bytes") != row.get("deployment_size_bytes")
+                            or input_signature.get("shape") != contract["shape"]
+                            or preprocessing != contract["external"]
+                            or output_signature != contract["output"]
+                            or (preprocessing.get("input_contract") is not None)):
+                        raise InputContractError("ASSESSMENT_PUBLICATION_CONFLICT")
+                    input_signature = {**input_signature, "dtype": contract["dtype"]}
+                    preprocessing = {**preprocessing, "input_contract": contract}
+                    deployment_metadata = {**deployment_metadata, "input_contract_resolution": {
+                        "source": "verified_assessment", "attempt_id": row.get("threshold_assessment_attempt_id"),
+                        "reason": "immutable_publication_missing_dtype"}}
+                except InputContractError as exc:
+                    raise ProductiveModelError("MODEL_INPUT_CONTRACT_INVALID", reason=str(exc)) from exc
 
         mapping = _mapping(row.get("label_mapping_snapshot"))
         if not mapping:

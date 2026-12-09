@@ -1,0 +1,12 @@
+{
+  "repair.py": "050cb07a72aaafcd1c6e7c67d45fc039280dda7ae0eb850d1b8e19980dfe6e27",
+  "reproduction.json": "38453770366d4044b403e0c241e9d6b29bf9f5b093343477f805246d99006228",
+  "repair.log": "e67657f641efe8f979f38e138bb9c5d6dc70265fac147b349eada75cb291eabe",
+  "REPORT.md": "23eb6bad06374639b986f4f251b6fff09c6ef9040458d5320c15f7ed756bc69c",
+  "reproduction.log": "a1a33cbad338eccf1c5c14f5e1f639f150f92daf9263ead93e6393047e44e233",
+  "repair_attempt_immutable.py": "11cca6af5f1ee7b7894732ad7e4ed601f55c59dd9809a70d8659d2486811b424",
+  "tests.log": "d102cede95caf04de0898e907a17ca3ba5496ed84ee1aba2cc91e5cee4e56117",
+  "verification.json": "0258b3a4c8aced8875e17b2ec298dc2795457f30c4bb93f9d70c45e4d3348bd2",
+  "verify.py": "6a6e0ea0ac7fd7bf4a22af8ca85247d9d227d37c8bce6cf219307f71f0e8d87c",
+  "verification.log": "7575d99cc3f56e331af397ca43bb7cd673802d9aea60b2c3ab6b2f7858ed9e35"
+}

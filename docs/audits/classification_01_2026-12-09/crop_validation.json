@@ -1,0 +1,2545 @@
+{
+  "count": 247,
+  "checks": [
+    {
+      "id": "56891518-0145-4150-9aaf-26c00eb8693d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/c5a78d80-1557-4b40-8184-2be05a28410b/crop.png"
+    },
+    {
+      "id": "393d2f8f-b11a-44cf-b832-5e69d8787d05",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b118a977-c99a-4f06-954b-6f88186be1f0/crop.png"
+    },
+    {
+      "id": "28f58c04-62b3-44b4-9a42-9e32b2d5f3de",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/99a6a8e1-f4f1-49f0-b175-29bd2297589f/crop.png"
+    },
+    {
+      "id": "6349453e-d5e6-470c-b404-d4f3b6b2da12",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/4d6f0355-1398-4053-beea-a879cff0a032/crop.png"
+    },
+    {
+      "id": "b107e342-58cd-436a-b193-ad952fe42ad1",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d6f93869-5ab2-46c3-9ae1-1462b0fe8590/crop.png"
+    },
+    {
+      "id": "0c3848aa-31c3-48f3-9373-31df765c0130",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/262d31ac-f2ba-4c8b-8b85-5c373bf2ae97/crop.png"
+    },
+    {
+      "id": "4813de74-ea05-49f1-bc92-dd054e81f733",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/c55dcbd0-23a5-4567-b3ec-9c99c8dc3bb7/crop.png"
+    },
+    {
+      "id": "10745b10-d5a5-4874-8d2e-12f9cfe6b3a3",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8517c9ba-e483-4935-aea3-600fcd1bc624/crop.png"
+    },
+    {
+      "id": "cd4695af-c601-4a0f-838d-d958c39ab753",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/021e192e-1316-4d44-a083-d4cf59c77c54/crop.png"
+    },
+    {
+      "id": "92939cc6-a5e1-4aee-b991-51a48bf2d75e",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/58b5d172-2f3d-49e3-9887-bd6c257de504/crop.png"
+    },
+    {
+      "id": "a2277afc-19d9-49d9-9185-aeabda686189",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/95be1fe2-d1f4-4cc8-aa76-8ecb0f83d28e/crop.png"
+    },
+    {
+      "id": "a4b6ccb4-16cb-442f-bb89-2f7b4b65a5d2",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/976190c6-0394-4de9-a20b-0504601cc8ef/crop.png"
+    },
+    {
+      "id": "c9e65c9c-f20b-4e8c-991e-b60bb863d7f1",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/a78c6d14-d9ce-46f4-9a31-6097c9bf6cb7/crop.png"
+    },
+    {
+      "id": "9603380a-e76c-4420-ac0f-a84a7a8f5cd9",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/4aeea78a-5f25-42ed-9bfc-b82a0d299cb5/crop.png"
+    },
+    {
+      "id": "fc89e668-621d-4476-b253-8ca2f1e22f7c",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2f3e72a1-306e-4e11-92f9-cfbdb26f4827/crop.png"
+    },
+    {
+      "id": "a6c050eb-f868-4a64-902d-445ee7874166",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/4f647400-5195-428e-b6e6-1f8ad0d31c45/crop.png"
+    },
+    {
+      "id": "b90e7206-3943-4a0d-9a16-aea055bde378",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/6ba5604a-703f-4fb7-8632-2223f6a06472/crop.png"
+    },
+    {
+      "id": "62c43576-8602-4884-8710-20dae3505b57",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/502ead32-37ea-4db6-951c-a971115fca9a/crop.png"
+    },
+    {
+      "id": "15b3c637-ad18-44ff-82cc-ca0b2a81e1a5",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/1a021222-636c-4994-bc88-7d2547d1e4aa/crop.png"
+    },
+    {
+      "id": "5ba6fddb-7f94-451a-a106-97c6b82aa30a",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/dbbae261-8ad0-4a75-942a-aa2d00e1edbf/crop.png"
+    },
+    {
+      "id": "b33c9c4d-0636-4f9c-9341-b64b0f97d628",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/06b43e74-2eed-4783-b55f-8ee5e01c9d00/crop.png"
+    },
+    {
+      "id": "ca3a3699-92b5-471b-af82-d190c2e00905",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5c5fa751-0814-47b4-b118-0bcf4c44186d/crop.png"
+    },
+    {
+      "id": "1f35c320-9a39-4141-b834-40d6a5cd234c",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2aebc0e4-9da6-4a9a-99fe-5366d10cb907/crop.png"
+    },
+    {
+      "id": "b4ab68cf-74cb-45d8-aeb6-35a05cbd1c97",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d8e9914c-7bab-44c5-9ec2-50958ba1de0c/crop.png"
+    },
+    {
+      "id": "a5c6c6bd-fe9e-4c4e-ba11-87f509e8f013",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/718d900d-07f9-4406-864b-d1e147ca1818/crop.png"
+    },
+    {
+      "id": "b1861247-d994-4d93-9511-25ea82031934",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7878a50a-852e-4a97-829f-b77cbf0bc120/crop.png"
+    },
+    {
+      "id": "3b582cc3-dfd8-4f4b-9c3f-e6a33f32384b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/44a7898a-4a64-45ca-b812-e6afda528ac0/crop.png"
+    },
+    {
+      "id": "9598a630-e6b8-47fa-a001-f9fe32e8a839",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/61076858-4a3e-4508-aea5-4bca91a86777/crop.png"
+    },
+    {
+      "id": "a8970ae3-db33-4307-8dda-bc99e8f7843b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9f25b3f2-e8ad-429b-ada2-47b78344f221/crop.png"
+    },
+    {
+      "id": "0b178d46-9e87-4dfc-a101-ff8777ae6a3d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/13875626-b20f-41a1-8948-4246fee01656/crop.png"
+    },
+    {
+      "id": "6c324d74-2590-46ac-aacb-6dd551126ff7",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9a6fc093-a197-4837-a844-bdc24c115d4c/crop.png"
+    },
+    {
+      "id": "fa7044eb-5449-4c84-8518-bdd33c9b5625",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7955e7ca-64e3-40af-8547-11e66615729c/crop.png"
+    },
+    {
+      "id": "78d82275-4e75-4232-8487-3debf8d55627",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9c373b54-0b5b-4cd9-9bae-fdffdcdcd5fe/crop.png"
+    },
+    {
+      "id": "67f9f344-678f-4c0f-b16d-25442904ae72",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/38d1cee8-244c-4e8f-9312-5621eadfc6c9/crop.png"
+    },
+    {
+      "id": "6eb8be09-888d-4fe1-a5fb-d397d0e17270",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/eaa3b534-0cb1-4660-8751-040816a2d817/crop.png"
+    },
+    {
+      "id": "bd3e2f74-697a-448a-9c12-a9ab464fc4ef",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/23954d03-8150-4a24-83bd-9b8c68d8df68/crop.png"
+    },
+    {
+      "id": "40dce197-cfdf-45c9-889d-266af43e546f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/483595dc-3902-42f4-b9bb-67258be830bc/crop.png"
+    },
+    {
+      "id": "96955c72-01c8-4c20-84f9-1b4aa75a7256",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5a020601-668a-4566-8d8b-9a51edb9c3a7/crop.png"
+    },
+    {
+      "id": "f98a6f73-d09b-4987-98d3-d59339b4067f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/fd9c5622-2733-4541-8a0e-cf46290b7a05/crop.png"
+    },
+    {
+      "id": "a67d2115-e3bc-4f9b-8f5e-e08b0faf438c",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8cb61ddd-648f-499e-acee-ed17a3ac6d1c/crop.png"
+    },
+    {
+      "id": "ad8809c1-03a9-4b5c-aca6-09fd20facba5",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5e43b196-37d5-4dc0-a706-eb65954d2c65/crop.png"
+    },
+    {
+      "id": "99562c7e-e769-446a-9dfd-e94c220c353c",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2ae1348c-d40c-4824-a15a-b9ba5d65e4b1/crop.png"
+    },
+    {
+      "id": "e54c9ea1-9432-4308-b6db-b1e041a2a0a8",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/a67fffbc-43fb-474b-a4d9-1ff0daa00b53/crop.png"
+    },
+    {
+      "id": "66e6f897-9392-49b3-a64a-eaa1c75eb300",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7db1fb07-dabf-459a-a473-fe49cede1e7c/crop.png"
+    },
+    {
+      "id": "2a1060c2-1ffd-4471-9a34-f0f0043b1422",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/cfd4f1bb-c817-4751-9ac1-36cfe126e552/crop.png"
+    },
+    {
+      "id": "c067602b-5a4a-46c5-bf94-c949362a12c0",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5ccad1fb-39d4-4d3e-a2de-6423d215d676/crop.png"
+    },
+    {
+      "id": "38e31feb-8240-414d-a3de-4a8e8584da0f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/f2206afa-affd-47ae-805a-26a42179956d/crop.png"
+    },
+    {
+      "id": "1e0a16e2-9f75-4140-90c0-71c290c4d5e2",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e86fe064-4114-4097-b17d-69c37a166836/crop.png"
+    },
+    {
+      "id": "41332578-a74e-4a0c-8522-d8e317d93497",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/bd90e82e-7edf-4d2b-b657-b138acee868c/crop.png"
+    },
+    {
+      "id": "bc7e9d27-927c-4378-8d6d-7ebdd95bec37",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e979f068-2972-4b57-aeda-d437aec26257/crop.png"
+    },
+    {
+      "id": "9918dca8-9544-4857-ac8d-bba902164b6f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/3b46cf9c-18c9-437e-a027-85d511d42865/crop.png"
+    },
+    {
+      "id": "9abc1442-afc2-4f3a-9f00-fda76262d61b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/0f723e32-f9cb-4e56-8542-9ce8cb95f3e3/crop.png"
+    },
+    {
+      "id": "d5ee5865-cdfc-4085-8a69-8d077b262f14",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9a6a725c-51ac-4d00-af39-37982f91e1d6/crop.png"
+    },
+    {
+      "id": "4f41528e-a13a-44d5-b9fd-5cbb1286f5be",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/95fedfc7-3df9-4713-af21-92b6beb713fe/crop.png"
+    },
+    {
+      "id": "e9a88735-e75f-4507-ae4d-2305cbd6eb4b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/cf2c9f4d-d32d-4231-8fe7-1ae75e49823a/crop.png"
+    },
+    {
+      "id": "85ae3ff7-eeee-4324-9ead-ac2672d1565e",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/cb7b61a9-fef5-4498-8f19-1bcc500650ff/crop.png"
+    },
+    {
+      "id": "508886cb-9dfc-48e1-8fac-5dba22d975ef",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/45d752c6-93af-4ae8-9c7d-69761d6d84a6/crop.png"
+    },
+    {
+      "id": "784b3247-e9ee-4ec5-abd9-b121dfe495fe",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e8331f78-8e63-406a-b410-6162bdde2ee6/crop.png"
+    },
+    {
+      "id": "326718f3-36d9-4e3e-86e8-d9d288568d02",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/1d65eef4-a325-4c6b-855a-6663bdfd16de/crop.png"
+    },
+    {
+      "id": "6c679542-20a3-4b1a-ab42-787141257f57",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/ac3d17ac-4a52-4185-bff5-fbf698e869a7/crop.png"
+    },
+    {
+      "id": "d9d6cd5c-9b52-47f9-bc94-830cde80a840",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/21798aca-6ea2-477f-9277-17cb1838e18d/crop.png"
+    },
+    {
+      "id": "8e51e9a6-dc9e-4d73-bcbc-21892dfbca6b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/ae729519-cba0-4622-ada2-55f86a14650b/crop.png"
+    },
+    {
+      "id": "32bca883-900e-4848-8043-0cc9ee24e811",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/43bf1d0f-9a99-41fd-b4d4-2bdc4dc9b309/crop.png"
+    },
+    {
+      "id": "66250fe9-148b-4c05-a1b4-55d9174012e5",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e8950eb1-fea9-492e-bad8-e737b4d333ad/crop.png"
+    },
+    {
+      "id": "08a7f423-c8e6-496e-9a6e-7fd0eee58e6f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b16ba1bd-9891-4663-ad86-37fec64c3865/crop.png"
+    },
+    {
+      "id": "d38c3d3e-7b8a-49c0-b3aa-7d1507cacda5",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/a5aef095-1f15-4ac6-b58b-fb35dfa09c7d/crop.png"
+    },
+    {
+      "id": "0bce67ed-b930-4db6-90e0-797029d15e06",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e7c8b773-6a0f-494e-8c7d-c77b1a4b395e/crop.png"
+    },
+    {
+      "id": "80caec2e-f7ce-4f57-a1ea-ba399f6790a8",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/3ce93dca-f691-498f-9c0a-0eebe952c31a/crop.png"
+    },
+    {
+      "id": "e003bc67-a491-4594-80fa-eb101556edcf",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/fbb23691-f3d4-43ab-9524-ad45a6deb29d/crop.png"
+    },
+    {
+      "id": "cb09f84e-55ab-47eb-ac40-9626632c8471",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/264037f2-8566-492d-8336-7daaeada5e35/crop.png"
+    },
+    {
+      "id": "5b199264-4cae-4d98-943d-3ebdaa34fd93",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/745e21d6-ee18-4c2c-b27f-439365688f18/crop.png"
+    },
+    {
+      "id": "23892487-4032-4c23-b5f9-bf992b543742",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9d7ae460-73e3-4198-b0c9-d1a032c6ea6f/crop.png"
+    },
+    {
+      "id": "cfbe63b4-c49f-4278-b9c2-cfd7f734725f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/bc9f93ea-b0e2-4df8-aaea-11c391bccd7e/crop.png"
+    },
+    {
+      "id": "dafb63b9-b8f9-4b2a-8f6f-52790f5aeaab",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7586c23d-b16f-42a8-b973-b73d70de04fd/crop.png"
+    },
+    {
+      "id": "091dffe2-5b2c-477c-a11a-deaeafaf5b7d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/29c8cc55-b51c-48d7-9bb3-a7aa90b1f559/crop.png"
+    },
+    {
+      "id": "0a6748f9-ec34-4f7e-ba03-339219df9626",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9f015a7a-cabe-470c-ae49-67a7a8f893f4/crop.png"
+    },
+    {
+      "id": "6299d58a-c29b-45c1-bc18-4efcb5c9ff84",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/f5f559be-9547-4330-aad9-4157f10d78a6/crop.png"
+    },
+    {
+      "id": "b707cda8-6143-4af7-b1fc-d7d6bf365203",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/cc368313-26cb-41a4-bd0a-9f8cba09e222/crop.png"
+    },
+    {
+      "id": "ea239e5f-23c9-4c27-9469-78395364a6cb",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e86f0257-8390-4afa-90bd-dbff660ac795/crop.png"
+    },
+    {
+      "id": "b76914f6-b444-49a8-9302-c7cdf8576b31",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/dbd0c625-5d4c-48de-8acc-3bf10c3f70f7/crop.png"
+    },
+    {
+      "id": "18aa7f32-88ae-4743-9659-57cf7b2d6f92",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5b499afc-a7a1-4910-90ba-d6d7846f658d/crop.png"
+    },
+    {
+      "id": "ecd57281-e7e3-439f-a500-3f5201182505",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5f3c9b91-4434-4105-a752-4b4670c894fd/crop.png"
+    },
+    {
+      "id": "38712a95-2b8c-4c47-9550-c61c57b49695",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/672cec03-7c9c-4e2c-af52-4bf8bf0822e7/crop.png"
+    },
+    {
+      "id": "49321d42-95c7-458f-a9a6-63b2f443fcb7",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/933ea5bd-9fc0-48f8-97d0-4adb7fe1b012/crop.png"
+    },
+    {
+      "id": "2677dfd2-26a0-476c-a159-1bd32401e413",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b34c6bba-2e32-4355-92a1-8721cfebbf87/crop.png"
+    },
+    {
+      "id": "8dfb1bd3-b9d2-4eb6-b414-b1559aed68c6",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5e569005-db40-47bc-81d6-dc255cbc866c/crop.png"
+    },
+    {
+      "id": "785abd16-d122-4d61-890f-64509f7d33c2",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/3d29b152-cda5-4ce1-b27a-245b3a22a289/crop.png"
+    },
+    {
+      "id": "b5d20afd-352b-4b7f-8535-e7c6fe7989bc",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/3f1aed28-96a9-44fb-b451-8391d5574ee4/crop.png"
+    },
+    {
+      "id": "a49ec790-7238-4949-bee7-644a443df668",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7d3c5a5e-26e1-4866-95fa-8e50b9de35e7/crop.png"
+    },
+    {
+      "id": "68f2bb6e-4e15-40b1-926e-3c22dd579fb9",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/bed0a47a-71b1-404d-842d-f7debd0d63a4/crop.png"
+    },
+    {
+      "id": "91574055-6dbf-4d5b-b54d-ce39b3fc086c",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5f039e26-8ef5-4889-ad86-0d7354b0b3f5/crop.png"
+    },
+    {
+      "id": "9d5ab255-578a-4e42-b786-09d6977fa99a",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9d603101-4762-47fd-8aba-4e784488c499/crop.png"
+    },
+    {
+      "id": "4bb2e48f-973d-4d29-9f35-78f6356e69bb",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/39b07c65-e381-45a6-8cd6-cf0409d3739f/crop.png"
+    },
+    {
+      "id": "ef07a0e8-6ebf-496d-8160-e8c224e1be33",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d7951a14-38f1-4e62-a2bf-29238128b64a/crop.png"
+    },
+    {
+      "id": "dcb935a8-5d9b-466f-90c5-b57e606d18eb",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/13a911d8-a20e-4ca1-a243-47ac1f4e7e9b/crop.png"
+    },
+    {
+      "id": "0a9cf23d-f901-454f-ab56-9a1f57ac2cc1",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/a01fad4e-3f10-461e-b069-8b58ddf60863/crop.png"
+    },
+    {
+      "id": "51e2eba5-1ece-4103-94a5-78ca544b84d8",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d117612b-725e-410b-a29a-8f5a8eba28d6/crop.png"
+    },
+    {
+      "id": "974090ef-f08a-4d9a-9d94-15430e11432c",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/c37a2226-0a3c-45c4-87f7-aaff8dd79def/crop.png"
+    },
+    {
+      "id": "369bd701-3e53-4860-9847-023b9b38071e",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/f8d3ab8d-5628-4396-b522-d687be9bb7b6/crop.png"
+    },
+    {
+      "id": "aaf198bf-c6a9-489f-aa77-f9be61bf9ba0",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/a43fff1d-1503-4936-b1f3-292d88a89f4f/crop.png"
+    },
+    {
+      "id": "1a5788de-280c-4b66-b4af-ade1e3c649ad",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/05b2db9f-1fef-43a0-800d-6e2605efe0ca/crop.png"
+    },
+    {
+      "id": "1e7054e2-25ce-498e-a877-6d9a57604df7",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/4cf728af-4a12-4b00-947f-db072f9a5b95/crop.png"
+    },
+    {
+      "id": "8cfd02ad-3a86-44a6-b3e2-ddb4768304f0",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d57e32f5-a6f3-403c-a856-5647e4251d7e/crop.png"
+    },
+    {
+      "id": "106210c1-8f8b-4329-8de8-620d737e063c",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/f0072ebc-2ab1-4a8a-a8ff-5402692061b2/crop.png"
+    },
+    {
+      "id": "bdfb6762-247e-4da8-bd76-bf622c603947",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/79e4453f-e0ab-4335-b818-20243ba3dc12/crop.png"
+    },
+    {
+      "id": "9e632064-cb53-4d95-8280-3594da8017d5",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/dd78727a-c690-4267-b4d9-64cf79068a5f/crop.png"
+    },
+    {
+      "id": "3a51f169-88e3-4169-8704-3e7809fc4a09",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/66a05f39-4827-418f-926e-d2ded65155f1/crop.png"
+    },
+    {
+      "id": "d0f8b539-a69e-457c-b948-f08ca88a2115",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2df2ac5e-87f1-40e6-9a6f-d59444d64a36/crop.png"
+    },
+    {
+      "id": "5d6b1c55-7f78-4469-8956-ffe6f114a3f9",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/672a1768-6be8-4bcf-a791-a47d807c905a/crop.png"
+    },
+    {
+      "id": "b333b317-ceed-42a4-aa2a-973cd8a15fb7",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/946516bb-b9e7-40dd-a8ad-44496b61cf9a/crop.png"
+    },
+    {
+      "id": "068804e6-933f-4fff-b3c7-e348b98d0090",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e217db0d-e97e-4373-bfee-aabe3d446b63/crop.png"
+    },
+    {
+      "id": "43b9ea6f-d711-41c1-9da7-b7a61bf20747",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8399d1fa-d473-44dc-90a4-ed60de92bd14/crop.png"
+    },
+    {
+      "id": "d83681fb-4149-4833-a60f-1abbf1452a52",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/aaf05e37-83e8-418d-9266-da5ff944c405/crop.png"
+    },
+    {
+      "id": "90e9b590-3c69-4956-aa73-089b76410d1f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/190d1849-c904-41cf-84c6-fb31685179ad/crop.png"
+    },
+    {
+      "id": "90238f85-0a79-49fb-b3ca-32e04c8a1f2a",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/90897e3b-d3e7-4303-bd43-db12f193c955/crop.png"
+    },
+    {
+      "id": "05b105f2-77eb-4c88-afe3-89dbad8932a6",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8c98989e-ee9c-4854-bada-0398c463c361/crop.png"
+    },
+    {
+      "id": "1151ad7a-2f44-487f-a302-0a2d1883cfe7",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b88100f7-0d92-426a-86ee-6667e9f71d06/crop.png"
+    },
+    {
+      "id": "03810b24-6ca3-491f-812a-0e5a6c45f77c",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/43a24f76-e24e-48e1-b280-cca1434ec404/crop.png"
+    },
+    {
+      "id": "65d25985-0776-4bc5-bea0-08b1e0bf81d3",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/188cc3d2-27f0-4820-a34e-7a0cf4277b50/crop.png"
+    },
+    {
+      "id": "20f47882-fbf6-42ae-853b-45cddf2bc957",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/86bfa8f7-fcdb-42d3-a929-f7abfa922442/crop.png"
+    },
+    {
+      "id": "a3ae66b7-a97c-46f2-ad84-ab6c83c793ea",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/3849f39e-dbf7-4dca-bc7f-920f71c707e9/crop.png"
+    },
+    {
+      "id": "5ab12349-c82f-4bcc-ae7b-04fbed27440d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9b151bdc-51c0-4cbf-990f-2fca9e7fc746/crop.png"
+    },
+    {
+      "id": "14172c58-1031-4bd2-936e-1841caef3e3f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/bc7b516a-0827-45f5-a258-d17e53a8ff39/crop.png"
+    },
+    {
+      "id": "d9702336-f1a7-4c0a-987b-f9c1335a41b0",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/4a24c1c3-3925-468b-bad8-d28bd37572f3/crop.png"
+    },
+    {
+      "id": "4b1582c8-1597-4d96-8598-114e10f830df",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/500574e0-b924-4196-a221-e525d896d107/crop.png"
+    },
+    {
+      "id": "8eee5970-d9c5-4af6-88b0-706f0850b679",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8cb6eeeb-e54a-461d-8c7a-fc3d3f590252/crop.png"
+    },
+    {
+      "id": "fcfe1419-a155-42f3-842a-87625221f288",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/40d44b45-5022-4db0-8c1e-bd0ba9402508/crop.png"
+    },
+    {
+      "id": "9d071502-1aa5-40a2-b443-752f43c7d11e",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b0e20a9c-f6ec-46ef-94cd-121d6ec40bee/crop.png"
+    },
+    {
+      "id": "deaa2fa0-f4dd-486a-9170-9811824cd8ba",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2d66b4c4-836e-46ea-9a3e-4cfa2dc8dd83/crop.png"
+    },
+    {
+      "id": "48f865df-9ce4-4d10-85f8-2259912c0243",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/420fa0c8-94dc-41d9-8179-8a990fc76db4/crop.png"
+    },
+    {
+      "id": "9e043cce-923b-4ffb-9541-38c11e26102a",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/0ce94c69-f447-4ed5-b610-b40dc5866a99/crop.png"
+    },
+    {
+      "id": "ffd7bd37-3f5e-4fb8-b47e-ec20396815dd",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/3ae28819-70a1-4ea2-a47a-0f5acfc42d76/crop.png"
+    },
+    {
+      "id": "29e8ac3b-958c-4149-947c-c78cd3abf3c2",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d5b568df-5633-4ea6-824d-6f0dcc2a87ed/crop.png"
+    },
+    {
+      "id": "859992f8-9dda-40f5-a86c-6364de2fe94b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/3546d3ea-7e5b-4410-8782-9b6465012c98/crop.png"
+    },
+    {
+      "id": "3aafa292-01ee-4624-ad81-f30b819b96fd",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b55e0e85-2a19-473a-888c-4661eaf96b12/crop.png"
+    },
+    {
+      "id": "e89465e5-d018-4bf1-8845-141ee1af9a8d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d370218e-4da0-4f4b-90cf-7cfccb3bfe72/crop.png"
+    },
+    {
+      "id": "0e918ebd-6de0-4925-9c25-54516bac2aa2",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7bc8beef-f12e-441a-815d-37cca5af0823/crop.png"
+    },
+    {
+      "id": "4db159bd-9a46-46f8-8584-8a2e64424dd6",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d1497491-68c3-49db-b61f-64dde6d7f3ad/crop.png"
+    },
+    {
+      "id": "96b48c6a-a00b-4c96-8d20-390c12741e0b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e07a5156-0766-43ed-82c5-78274c574d3a/crop.png"
+    },
+    {
+      "id": "4a95d044-c976-491e-9730-dce2c4a0336b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b71d1847-1882-4f46-8a08-6d387c8060e3/crop.png"
+    },
+    {
+      "id": "58ef4a89-deb8-4b44-a25c-29f5ca8fdd48",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/63c0d488-a842-41ff-bca2-c5826ff40bdc/crop.png"
+    },
+    {
+      "id": "5a505164-d48c-4824-a146-a7652750daec",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/114e1084-dd04-4124-8800-8b06725a1ef2/crop.png"
+    },
+    {
+      "id": "bb4090b4-09d7-4dab-90a0-21f5e8371a33",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e854eb75-5b66-40d9-ac9c-b59a876775ae/crop.png"
+    },
+    {
+      "id": "f7d890de-d624-43f6-8be9-7ca28074c73d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9a551d26-3b45-4bfb-a4a1-861fb14cc0eb/crop.png"
+    },
+    {
+      "id": "06741daf-ec41-4659-9a93-705ec4eb58fa",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/bfe07535-2a7e-4d72-9c67-783dd6b571ee/crop.png"
+    },
+    {
+      "id": "cce82671-1c27-4a2b-a64e-48d3e908115f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/0ef4d8ab-5780-472f-825f-7695dba7abd4/crop.png"
+    },
+    {
+      "id": "7eee92b1-cc63-4f51-8de7-d2ad97825719",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/ca1b2190-96b0-4676-9106-8c68c27e49be/crop.png"
+    },
+    {
+      "id": "893514cd-d264-47ee-bec7-61e7cff7da2f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2a9a82db-27b0-4b2d-94b0-e74be83aa903/crop.png"
+    },
+    {
+      "id": "06ad084b-1bd6-485b-9827-5ab2144106de",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/c2ce16d8-4615-4fc5-8376-daa5ac3e243d/crop.png"
+    },
+    {
+      "id": "5199ec66-2441-4278-a6ab-73a13ab8c634",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/003367ce-7bf6-4988-b7e1-df775e9a1eaf/crop.png"
+    },
+    {
+      "id": "99bbcd44-62c4-4929-9779-ee9ec03854ab",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b3553526-6fb7-4980-aba5-104fb7cfbb34/crop.png"
+    },
+    {
+      "id": "efed5fb1-e0db-4e59-b8aa-657422a3e57d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/f2f33d4e-114f-4ed8-adc9-2cf3d8b20b6d/crop.png"
+    },
+    {
+      "id": "c413d80b-802c-4218-97fd-3b42db5771b3",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/4750c4cd-4a01-436e-b3ff-2cc6bfb124ec/crop.png"
+    },
+    {
+      "id": "548dbca8-d0f2-409d-b445-a71f0857c8b6",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/adf0f7eb-4c2a-45ff-b664-aee0ade808ff/crop.png"
+    },
+    {
+      "id": "dfd8ca21-39f7-4c00-89d9-5912f942a088",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2a6ce5fa-67c2-4716-9d82-9bbe483c26d3/crop.png"
+    },
+    {
+      "id": "1c04b493-240d-4665-a6d8-f1a5b169df5a",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/98656b10-ffe1-48c5-90f9-895749917cbe/crop.png"
+    },
+    {
+      "id": "77eff37e-c40b-494f-947b-a9915bf37121",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/a85b27dc-e4a2-439a-b6c0-68ce78de2408/crop.png"
+    },
+    {
+      "id": "93a7ed8e-9e20-4d12-80ca-ceba195c45d2",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/6d8d8b41-4208-4bab-8aca-0f2a8e9b38d1/crop.png"
+    },
+    {
+      "id": "1cc93f79-2f79-4646-987b-374631153a38",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/fef5717e-0bba-4424-b102-bdb38f76b970/crop.png"
+    },
+    {
+      "id": "f583bd3c-e58e-4b47-8485-274bb9db40da",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b3f7cc45-83f4-4e9d-95bb-0d277d6339e6/crop.png"
+    },
+    {
+      "id": "916ba138-3c60-475a-86e4-974ebec5cd3d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/13422f9e-a41b-4868-bdaa-be3d0cfada7a/crop.png"
+    },
+    {
+      "id": "23898ab4-2a92-4a2b-b296-4e4f36859a1b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/50913bc1-f133-4d3a-bbfb-f4e875421040/crop.png"
+    },
+    {
+      "id": "3ad86d0b-c7e2-4570-93f5-681c1cc4ca15",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b837482b-c734-47e7-ba25-fbb518e57e8d/crop.png"
+    },
+    {
+      "id": "8f08883a-4e5b-4c80-b69e-8bbb69776cad",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/cb329639-bfb2-47cb-ab36-3aeb82cc5a7a/crop.png"
+    },
+    {
+      "id": "af5f5619-91a4-42fa-b0c4-a909bbaa8cfe",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/176d044e-ce4a-45f5-b4d4-519dfb19d130/crop.png"
+    },
+    {
+      "id": "a4e3778d-912a-417c-976f-47d7bb1c9f31",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e8e8fdae-2c9c-43b0-8a6d-629506ad3a27/crop.png"
+    },
+    {
+      "id": "b8380653-5e5f-4dd7-9c5b-e5c0279d84c8",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/cc9571ec-a066-4057-b2e9-cdf29d5b3ea6/crop.png"
+    },
+    {
+      "id": "65eed557-3a7c-44d7-9677-897eae506e27",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7a49f505-73e3-43bf-87e5-531e2ad5e5f8/crop.png"
+    },
+    {
+      "id": "d192fe35-eb73-4545-bdf2-bab8261561cc",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b76641b9-d807-402a-8993-aad990e3a254/crop.png"
+    },
+    {
+      "id": "5a499286-649e-4272-825a-1d3756fe7fa9",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9b43695a-5c3a-456b-9cc9-0f05ec5ee773/crop.png"
+    },
+    {
+      "id": "14b9093e-b125-41ef-a79f-1bf913c4a8d5",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b42d8be0-7a99-472c-914f-3f7a9ecb5412/crop.png"
+    },
+    {
+      "id": "5fa3b767-9ec4-4477-846e-74e2239923b0",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/c0142662-63e8-41ab-9d84-356fd4f2eb9c/crop.png"
+    },
+    {
+      "id": "5a736e48-2a74-4e8a-a658-2f9f90d89cb7",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8af5ae6c-5d55-44ff-9b19-2c8f293e3e6e/crop.png"
+    },
+    {
+      "id": "314cfa01-ad16-41ef-9afb-2362bc624796",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/58996b45-915e-4827-9b9c-347447652938/crop.png"
+    },
+    {
+      "id": "6d921f32-3235-4e09-9c55-906235a4cdfe",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/bfd90b47-a697-4155-a5f4-7800ba4460d3/crop.png"
+    },
+    {
+      "id": "46233f98-c80b-4c90-9e23-cb0e145b261d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/86f6b4de-8648-456e-8e2f-efec2cb3ac67/crop.png"
+    },
+    {
+      "id": "ed8b714c-168d-4f19-b9da-adc4efcd165e",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7814b33d-6ba0-48ab-8c8b-2af983c718ca/crop.png"
+    },
+    {
+      "id": "30eceb47-9faa-4da4-b8a1-92f6ebd1604e",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/a88534be-cca8-4fbe-a7bb-020078d907df/crop.png"
+    },
+    {
+      "id": "a9b84a12-5b74-49b3-b05b-2ef7c38d9ffd",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d2cf4591-045a-4d5d-9657-0f93eb550412/crop.png"
+    },
+    {
+      "id": "a2d812e3-d76a-4c33-a5bf-2dd3fc67b96c",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/c6600aa0-d6c2-498a-a27f-228c2088a378/crop.png"
+    },
+    {
+      "id": "77666552-d7e6-4a7f-a20e-7ce363d2a5d6",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/737f27b5-fe8a-4929-abc1-8d737bd0afe8/crop.png"
+    },
+    {
+      "id": "ce9309b8-0b6d-4efd-8227-95139b9f98fb",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/c2294239-84d8-4548-b3ab-5a81b9e6f022/crop.png"
+    },
+    {
+      "id": "8bf3e0f5-75fb-43fc-92cd-bed10eb44a37",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b116b2b1-2725-4683-9451-a95e9cdeda1e/crop.png"
+    },
+    {
+      "id": "e79fd1f1-cf31-486a-be3f-142f2546ab2f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/add2b6e3-4f2b-4147-bf0e-a9d7e63d1636/crop.png"
+    },
+    {
+      "id": "c0259ca9-cf50-4794-b4dd-5f89e2dc7266",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/92d16b44-bda0-44aa-906a-db0a668248c8/crop.png"
+    },
+    {
+      "id": "c72d3bf9-b7c9-491b-b9e8-f4ff9e28c610",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/24796b1d-a77f-4dc8-bd6f-29ebd408cbcc/crop.png"
+    },
+    {
+      "id": "d248ad76-4dfa-41a1-bd94-3d1e09a8752e",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/3bcbf6a8-31e5-41a8-9a5a-3bb9b55e237c/crop.png"
+    },
+    {
+      "id": "7efa240d-d530-4efa-bf0b-40000e22b06f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7c6a1979-b61e-42e4-b1ed-79739467b109/crop.png"
+    },
+    {
+      "id": "ad6adf4b-bd21-46b8-ba40-b86191b7c2dd",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/91c63976-59d4-42b4-aae7-d41af1ca8045/crop.png"
+    },
+    {
+      "id": "6ad314cf-858a-41a1-b97d-79f661e8d689",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/78be79e0-0071-4b8d-b832-13bdae6ae34d/crop.png"
+    },
+    {
+      "id": "93a8fee7-34d8-4183-a172-d8a2cb09c78b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8be4ff0d-c78c-497e-b51d-533c16db5009/crop.png"
+    },
+    {
+      "id": "5433642e-ac37-4d41-b150-adae32759981",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7e3652fa-a9db-4cd3-bdee-541eb0f2cbce/crop.png"
+    },
+    {
+      "id": "b0ee0a3c-8215-4aea-996d-839329067c8f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/28972aea-2654-43cd-b0d2-88b5b370adb2/crop.png"
+    },
+    {
+      "id": "7b742168-2743-4899-aece-4e7d03a1abfa",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/ba9cb6c1-9cc9-47ca-a4e1-9e4c6aecb426/crop.png"
+    },
+    {
+      "id": "ee6952b4-1ae2-47d5-9d3d-78fef0c9fdee",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/958ca2e3-18bf-44a6-9ce4-d1099268b466/crop.png"
+    },
+    {
+      "id": "b0b44fa7-e773-4867-b60b-99aba1a9186d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8f008de0-0917-459d-94cd-169c9414046b/crop.png"
+    },
+    {
+      "id": "05ea1a6b-af4b-4616-b57c-aa8fc1fe0084",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2b95d9aa-b186-4016-81d1-da71f29ea114/crop.png"
+    },
+    {
+      "id": "7a7837b3-2ff0-4c4e-9c19-2375b3f3e0ca",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/386d2249-79e1-4dad-9235-67ff431d492e/crop.png"
+    },
+    {
+      "id": "60b75da1-2c0f-4d6f-a995-94f7d7156927",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/54a972f7-0e26-4ed2-bd4a-95b23417a7f0/crop.png"
+    },
+    {
+      "id": "8ad36e0f-22c5-46cc-9348-ac3126eb9fd0",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/1afccef0-d5fb-4c50-a0ca-e43ed35af861/crop.png"
+    },
+    {
+      "id": "62b00d09-6738-48f0-b1f9-5f9f4431f7e1",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/6b6d202c-ff67-4b4e-b7c7-244d68d078b0/crop.png"
+    },
+    {
+      "id": "e3d47a23-d8f2-42fc-b9df-b60459bbe305",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/6b559a2b-a6d0-40de-a510-2917cdfb4a0d/crop.png"
+    },
+    {
+      "id": "3032b0d9-48ed-4e18-89f9-84d3a8aca672",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/b65da719-a880-425e-a128-d1048ea29b51/crop.png"
+    },
+    {
+      "id": "3891d2e6-8772-4ce2-b340-393ffb768094",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/18ec0716-a66c-47cb-b9e2-a79641596a4e/crop.png"
+    },
+    {
+      "id": "e8db145e-b1fe-4bc1-a071-0152571aab56",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/33614866-ac0e-4373-845f-8fe1a47a9619/crop.png"
+    },
+    {
+      "id": "0883d5a3-6c32-42d4-b5b6-d413413d5701",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5004d02f-5ac0-485a-8fca-710f56bfca86/crop.png"
+    },
+    {
+      "id": "37661469-ef1d-4ad8-b465-f18686c463a8",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/962e24e6-0b36-4c92-b23c-5abf9f6de019/crop.png"
+    },
+    {
+      "id": "4011083b-446f-4aed-a338-5a39dfe56c33",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d707e391-2cf8-4995-b8ac-c6efbc3363ce/crop.png"
+    },
+    {
+      "id": "64101afc-f5ae-4ef1-928b-0800396fe070",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/e72166f9-0377-4cd4-874d-01a3122ce0d5/crop.png"
+    },
+    {
+      "id": "6e21342d-af53-457f-b3e5-9bca40040e4e",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/1f9f5c8b-f347-40d5-a110-937df7f8ace6/crop.png"
+    },
+    {
+      "id": "c47f2809-57e6-4983-bade-9bdc148b4356",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/f31de04f-5041-46dc-b3ee-71bb5c652925/crop.png"
+    },
+    {
+      "id": "7e5218c2-2780-4f4a-9f04-f719baade3e7",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/bb42d41e-e0e9-41d6-af62-078d31dbeae2/crop.png"
+    },
+    {
+      "id": "ae3ada3a-bcf8-451c-accd-75d5e813b14b",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/a07fc348-5388-4329-8787-39b52efd65a9/crop.png"
+    },
+    {
+      "id": "a4961c28-4da6-4c6b-8a59-7bd66df31635",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/819fb0f5-85a0-4a7f-ae4d-1220d512ad9f/crop.png"
+    },
+    {
+      "id": "c2b4191b-6bcb-4926-87d9-6ca26ec2a6a1",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/054d60a1-b47d-4800-90c1-d56a704da2db/crop.png"
+    },
+    {
+      "id": "37ce8436-b505-4d84-b753-eda44a53ca78",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2376f490-b01f-42f0-a562-c08b36628c89/crop.png"
+    },
+    {
+      "id": "b8f9583c-e8de-4d90-a3af-dae5702183b6",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/6ffbeea2-223c-454f-9dc3-db68213dccde/crop.png"
+    },
+    {
+      "id": "3f76ad02-62ee-4a8a-b1ef-8140b4c57039",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/222dc6ec-3eb1-4935-ab4d-37cfc9eb5257/crop.png"
+    },
+    {
+      "id": "bdf21d43-e33a-43d7-89a1-6295997938ba",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/cd421ece-cf5f-4406-8107-4fe23acc865b/crop.png"
+    },
+    {
+      "id": "a00e611a-2e5f-41a9-9375-58a28bcc40fc",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/1cee30de-198e-4b48-b51d-bb649b399a60/crop.png"
+    },
+    {
+      "id": "f4c57fb8-1cb3-4a49-8b63-fef31ab1458d",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d121f12f-9372-4a84-b6fa-7817ffc616b9/crop.png"
+    },
+    {
+      "id": "d18c0c33-3c31-4c0e-a352-7e115df0a5e7",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8ec769e2-aa95-49ed-b38d-0e12c0f02ff1/crop.png"
+    },
+    {
+      "id": "c5cd40b1-b8fb-40fc-b389-796e258e8bb2",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/f21768a9-0a73-4c58-9370-a31d0c2130f3/crop.png"
+    },
+    {
+      "id": "41fd6f8a-acb3-4972-a409-d66eb4093fb2",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/998d1a0d-cade-4a44-b826-0ed56cc61fb0/crop.png"
+    },
+    {
+      "id": "8f193bd7-674b-48f2-a7c5-cc8ab35f1544",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/41e0f86c-f425-4a59-9123-0b698e0fe49b/crop.png"
+    },
+    {
+      "id": "cd7bb74d-c72b-46c7-86ba-f7c85c68bd74",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7da286d5-9984-4699-8923-4eec1f3de785/crop.png"
+    },
+    {
+      "id": "d6178feb-6eba-4db6-915a-f2c7eb41239a",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8478840a-f702-45a6-af3a-b115a98de626/crop.png"
+    },
+    {
+      "id": "85f168a6-2617-4d50-a17f-6b4030ecfd30",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/1ba0d38b-538c-4742-8e4e-a1493629cddb/crop.png"
+    },
+    {
+      "id": "ff97a134-4178-44a1-b351-88b9418d7721",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/ebf29fcc-d8b0-4f19-a317-32209f7abe56/crop.png"
+    },
+    {
+      "id": "a24cfdfc-1f62-40be-a0ee-627087a33464",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d1a58888-c873-4283-bd48-934e59fbca4a/crop.png"
+    },
+    {
+      "id": "54e8c77c-4ada-475a-b9d5-f768b9d8bad6",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/9bff4204-5666-4643-9041-e21bebd7260e/crop.png"
+    },
+    {
+      "id": "38ded9df-2832-444c-bb4b-caae097a252f",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/dea09623-009b-41a4-a407-653d079a074d/crop.png"
+    },
+    {
+      "id": "e0a41b87-afe6-4796-9787-e499ef631267",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7eb28427-1a78-4dc5-b023-51d31d4bec02/crop.png"
+    },
+    {
+      "id": "1e47b913-502a-46d0-9432-dce74f735147",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/fc0dc307-7036-4f9b-a639-537bffa0da3d/crop.png"
+    },
+    {
+      "id": "60e45ce9-4cf2-4e8e-aa05-ab0d536075f6",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8ee8747b-d5e3-44e7-8fe9-2d21c8894ec8/crop.png"
+    },
+    {
+      "id": "4c7b360a-1488-4cd4-8a0f-1dfba9440cd1",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/bfd90d6c-36d9-4270-a98a-a97495378eb6/crop.png"
+    },
+    {
+      "id": "2b2d8d5c-c577-43f1-91e0-14c616c804a3",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/5b17feff-c709-4cdf-b490-25b4d9b5b34e/crop.png"
+    },
+    {
+      "id": "2a4d35ce-9f30-4c17-a975-a3fb04da0117",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/8bbbc4df-10a8-4683-b353-109b630acf93/crop.png"
+    },
+    {
+      "id": "1f702eb7-ffde-4519-b966-d8e96903d735",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/35a95b76-381a-4cd2-b075-4c2fa2fd0dc8/crop.png"
+    },
+    {
+      "id": "c5dd55c0-d60f-4218-ba48-e66f63137833",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/7fd4aedc-dd31-456c-ad3d-e7b1b75374f0/crop.png"
+    },
+    {
+      "id": "90995850-0f24-4571-89a1-1bd6568df63a",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/3dad1cbb-6341-4c3b-9a31-4d2c301b6f44/crop.png"
+    },
+    {
+      "id": "b3eb1d1d-c229-49bc-a7cb-5a7ffacf5c33",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/97b6614b-a09d-458d-ae77-82566adce79b/crop.png"
+    },
+    {
+      "id": "8142d9e8-8053-4d63-b48b-cd81ff2cc074",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/00114654-5a9f-4a2f-bd9d-0080106fd053/crop.png"
+    },
+    {
+      "id": "4151939c-496c-4467-b809-c2438194b004",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/d3ce1b55-8e4d-41d6-9b3b-3b2a1c0f2d23/crop.png"
+    },
+    {
+      "id": "bb9d778c-ff2d-4151-9bb8-b82704860999",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/1ec0d70d-d976-4954-926f-2f29f122f24e/crop.png"
+    },
+    {
+      "id": "a74d54d0-10f6-4d3c-8c8a-ec59dcbd03fc",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/2f877506-9b9e-4c64-81d2-b5fda8fa2e88/crop.png"
+    },
+    {
+      "id": "090e93e8-baf2-4554-884f-6fe05d140db0",
+      "exists": true,
+      "checksum_ok": true,
+      "size_ok": true,
+      "dimensions_ok": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "path": "/app/var/storage/cell-crops/89a1905d-29dc-4103-9191-932d72facb06/ba52d8ac-31ff-4b59-b912-87b4b398aa50/b8525184-3e52-4a85-9ec8-d95236044740/93753659-921a-42d3-9272-c24aa49bc920/crop.png"
+    }
+  ],
+  "isolated_inference": {
+    "contract": {
+      "adapter_version": "1.0",
+      "architecture": "custom_cnn",
+      "channels": 3,
+      "decode": "tf_decode_image_rgb_v1",
+      "dtype": "float32",
+      "external": {
+        "location": "loader",
+        "mode": "rescale_0_1",
+        "output_order": "RGB",
+        "version": "tf_preprocessing_v1"
+      },
+      "internal": {
+        "location": "none",
+        "mode": null
+      },
+      "label_mapping": {
+        "0": "uninfected",
+        "1": "parasitized",
+        "positive_class": 1,
+        "positive_label": "parasitized"
+      },
+      "output": {
+        "activation": "sigmoid",
+        "dtype": "float32",
+        "meaning": "probability_parasitized",
+        "shape": [
+          null,
+          1
+        ]
+      },
+      "resize": {
+        "antialias": false,
+        "location": "loader",
+        "method": "bilinear"
+      },
+      "schema_version": "malaria_input_v1",
+      "shape": [
+        null,
+        200,
+        200,
+        3
+      ],
+      "source_order": "RGB",
+      "source_scale": "0_255"
+    },
+    "input_shape": [
+      1,
+      200,
+      200,
+      3
+    ],
+    "input_dtype": "float32",
+    "input_min": 0.5106672644615173,
+    "input_max": 0.9395970702171326,
+    "output_shape": [
+      1,
+      1
+    ],
+    "output": [
+      [
+        0.053373679518699646
+      ]
+    ],
+    "output_finite": true,
+    "range_valid": true,
+    "crop_id": "56891518-0145-4150-9aaf-26c00eb8693d",
+    "persisted": false
+  }
+}

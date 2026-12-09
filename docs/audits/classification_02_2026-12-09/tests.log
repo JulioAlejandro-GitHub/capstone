@@ -1,0 +1,14 @@
+..................................................                       [100%]
+=============================== warnings summary ===============================
+tests/test_cell_activation_read_only.py::test_real_selected_checkpoint_loads_without_registering_or_activating
+  <frozen importlib._bootstrap>:488: DeprecationWarning: Type google._upb._message.MessageMapContainer uses PyType_Spec with a metaclass that has custom tp_new. This is deprecated and will no longer be allowed in Python 3.14.
+
+tests/test_cell_activation_read_only.py::test_real_selected_checkpoint_loads_without_registering_or_activating
+  <frozen importlib._bootstrap>:488: DeprecationWarning: Type google._upb._message.ScalarMapContainer uses PyType_Spec with a metaclass that has custom tp_new. This is deprecated and will no longer be allowed in Python 3.14.
+
+tests/test_cell_activation_read_only.py::test_real_selected_checkpoint_loads_without_registering_or_activating
+  /usr/local/lib/python3.12/site-packages/keras/src/utils/python_utils.py:190: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+    value = float(value)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+50 passed, 3 warnings in 5.25s

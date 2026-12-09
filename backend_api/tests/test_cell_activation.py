@@ -73,6 +73,8 @@ def candidate(ctx, *, train='completed', state='verified'):
            'training_run_id':str(training),'path':str(path),'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),
            'bytes':path.stat().st_size,'input_contract':{'architecture':'custom_cnn','shape':[None,2,2,3],
              'external':{'mode':'rescale_0_1'},'output':{'shape':[None,1],'meaning':'probability_parasitized'},'label_mapping':mapping}}
+    from src.malaria_dl.data.input_contract import make_input_contract
+    model['input_contract'] = make_input_contract('custom_cnn', '1.0', (2, 2, 3), 'rescale_0_1')
     sample,owner=uuid4(),uuid4()
     payload={'schema':'assessment_identity_v1','dataset':{},'samples':[{'sample_id':str(sample),'patient_id':'synthetic-patient','label':1,'split':'val','sha256':'a'*64}],
              'protocol':{'version':'fixture','splits':['val'],'purposes':['development']},'kind':'evaluate','model':model,'split':'val','purpose':'development',
