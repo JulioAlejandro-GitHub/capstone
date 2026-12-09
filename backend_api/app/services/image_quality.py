@@ -3,7 +3,9 @@ from __future__ import annotations
 import math
 import statistics
 
-from PIL import Image, ImageOps
+from app.services.optical_field import identify_field
+
+from PIL import Image, ImageOps, ImageFilter
 
 from app.services.image_validation import validate_image
 from app.services.local_storage import (
@@ -30,12 +32,14 @@ def _entropy(values: list[float], bins: int = 256) -> float:
     return -sum((count / total) * math.log2(count / total) for count in histogram if count)
 
 
-def _focus(values: list[float], width: int, height: int) -> tuple[float, float]:
+def _focus(values: list[float], width: int, height: int, mask: list[bool] | None = None) -> tuple[float, float]:
     laplacian, gradients = [], []
     for y in range(1, height - 1):
         row = y * width
         for x in range(1, width - 1):
             index = row + x
+            if mask is not None and not all(mask[i] for i in (index, index-1, index+1, index-width, index+width)):
+                continue
             center = values[index]
             laplacian.append(values[index - 1] + values[index + 1] + values[index - width] + values[index + width] - 4 * center)
             gx = values[index + 1] - values[index - 1]
@@ -124,6 +128,29 @@ def assess_image(image: dict, profile: dict, storage: LocalStorage | None = None
             "bright_pixel_ratio": sum(v >= profile["bright_threshold"] for v in luminance)/len(luminance),
             "near_black_border_ratio": border, "usable_field_ratio": usable,
             "metrics_json": {"channel_means": {"red": channels[0], "green": channels[1], "blue": channels[2]}}}
+        if profile.get("optical_field_enabled"):
+            field = identify_field(rgb)
+            metrics["metrics_json"]["global_metrics"] = {
+                k: v for k,v in metrics.items() if isinstance(v, (float, int))
+            }
+            metrics["metrics_json"]["optical_field"] = {"identified": field is not None}
+            if field is not None:
+                mask = [bool(v) for v in field.getdata()]
+                selected = [v for v,m in zip(luminance,mask) if m]
+                p05,p50,p95 = (_percentile(selected,q) for q in (.05,.5,.95))
+                focus_mask = [bool(v) for v in field.filter(ImageFilter.MinFilter(7)).getdata()]
+                focus,gradient = _focus(luminance,width,height,focus_mask)
+                metrics.update(brightness_mean=statistics.fmean(selected),
+                    brightness_p05=p05,brightness_p50=p50,brightness_p95=p95,
+                    contrast_p95_p05=p95-p05,luminance_stddev=statistics.pstdev(selected),
+                    entropy_bits=_entropy(selected),laplacian_variance=focus,tenengrad_mean=gradient,
+                    dark_pixel_ratio=sum(v<=profile["dark_threshold"] for v in selected)/len(selected),
+                    bright_pixel_ratio=sum(v>=profile["bright_threshold"] for v in selected)/len(selected),
+                    near_black_border_ratio=0.0)
+                # Keep the global usable area: a small field cannot pass by itself.
+                metrics["metrics_json"]["optical_field"].update(
+                    area_ratio=sum(mask)/len(mask), bbox_analysis_pixels=field.getbbox(),
+                    metric_scope="optical_field", exterior_black_border_excluded=True)
         warnings, failures = _codes(metrics, profile)
         return {**metrics, "assessment_status": "completed",
                 "quality_verdict": "fail" if failures else "warning" if warnings else "pass",

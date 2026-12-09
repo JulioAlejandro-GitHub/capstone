@@ -30,6 +30,18 @@ PROFILES = {
 }
 
 
+# Separate keys preserve stored v1 snapshots and allow an explicit rollback.
+for _key, _profile in list(PROFILES.items()):
+    PROFILES[_key.replace("_v1", "_v2")] = {
+        **_profile, "profile_key": _key.replace("_v1", "_v2"),
+        "profile_version": "2.0.0", "algorithm_version": "pillow-optical-quality-2.0.0",
+        "optical_field_enabled": True, "logical_definition_date": "2026-12-09",
+        "optical_field_contract": {"threshold_8bit": 12, "max_detection_dimension": 256,
+            "minimum_area_ratio": 0.10, "maximum_area_ratio": 0.95,
+            "hull_occupancy_range": [0.65, 0.91], "minimum_black_exterior_ratio": 0.98},
+    }
+
+
 def select_profile(acquisition_origin: str, source_system: str | None) -> dict:
     if acquisition_origin == "research_dataset_import" and source_system and "nih" in source_system.lower():
         key = "nih_nlm_v1"
@@ -37,7 +49,7 @@ def select_profile(acquisition_origin: str, source_system: str | None) -> dict:
         key = "external_capture_v1"
     else:
         key = "manual_microscopy_v1"
-    return snapshot(key)
+    return snapshot(key.replace("_v1", "_v2"))
 
 
 def snapshot(key: str) -> dict:

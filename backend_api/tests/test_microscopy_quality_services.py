@@ -21,9 +21,9 @@ class Storage:
 
 
 def test_profile_selection_and_snapshot_are_versioned():
-    assert select_profile("manual_upload", None)["profile_key"] == "manual_microscopy_v1"
-    assert select_profile("research_dataset_import", "NIH-NLM")["profile_key"] == "nih_nlm_v1"
-    assert select_profile("external_capture_system", "scope")["profile_key"] == "external_capture_v1"
+    assert select_profile("manual_upload", None)["profile_key"] == "manual_microscopy_v2"
+    assert select_profile("research_dataset_import", "NIH-NLM")["profile_key"] == "nih_nlm_v2"
+    assert select_profile("external_capture_system", "scope")["profile_key"] == "external_capture_v2"
     first = snapshot("manual_microscopy_v1")
     first["minimum_width"] = 999
     assert snapshot("manual_microscopy_v1")["minimum_width"] != 999
